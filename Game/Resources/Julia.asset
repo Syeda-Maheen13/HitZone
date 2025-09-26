@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93744d7c712561543a9e0aa9049eaff7, type: 3}
+  m_Name: Julia
+  m_EditorClassIdentifier: 
+  characterName: Julia
+  characterImage: {fileID: 21300000, guid: ce2c8ed6ed600274ea7e5eacba0f83f6, type: 3}
+  characterPortrait: {fileID: 21300000, guid: b1cd0470c54664141b83a77e17d2d631, type: 3}
+  characterFullBody: {fileID: 21300000, guid: 7b7ee47f261cc644dbf397abf1f28c4b, type: 3}
